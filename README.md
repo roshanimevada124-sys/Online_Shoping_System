@@ -1,46 +1,79 @@
-# 🛒 Online Shopping System (C++ OOP + File Handling)
-
-## 📌 Project Overview
-This is a console-based **Online Shopping System** developed in C++ using **Object-Oriented Programming (OOP)** concepts and **File Handling**.  
-
-The system allows:
-- Admin to add and manage products  
-- Customers to browse products, add items to cart, and generate bills  
-
-All product data is stored permanently using file handling.
+# 📚 Library Management System (C++)
 
 ---
 
-## 🚀 Features
+## 1. 📝 Introduction
+The Library Management System is a console-based application developed in C++ using Object-Oriented Programming (OOP) concepts.  
+This project helps manage library operations such as adding books, searching books, issuing, and returning books efficiently.
 
-### 👨‍💼 Admin
-- Add new products  
-- View all products  
-
-### 🛍️ Customer
-- View available products  
-- Add products to cart  
-- View cart items  
-- Generate total bill  
+It reduces manual work and provides a simple system to maintain library records.
 
 ---
 
-## 🧠 OOP Concepts Used
-
-| Concept        | Implementation |
-|---------------|--------------|
-| Encapsulation | Product class with private data |
-| Abstraction   | User abstract class |
-| Inheritance   | Admin & Customer classes |
-| Polymorphism  | Virtual `menu()` function |
+## 2. 🎯 Objectives of the Project
+- To implement **Object-Oriented Programming** concepts  
+- To manage **book records** efficiently  
+- To perform operations like **add, delete, search, issue, and return books**  
+- To understand the use of **vectors (dynamic arrays)**  
+- To simulate a **real-world library system**  
 
 ---
 
-## 💾 File Handling
+## 3. 🛠 Methodology / System Design
+The system is designed using **OOP principles**:
 
-- Product data is stored in: `products.txt`
-- Data is:
-  - Saved automatically when a product is added
-  - Loaded automatically when program starts
+- **Class & Object** → Book and Library classes  
+- **Encapsulation** → Data is accessed using member functions  
+- **Inheritance** → IssuedBook class inherits Book class  
+- **Polymorphism** → `display()` function is overridden  
+- **Data Structure Used** → Vector (dynamic storage)  
 
-### 📂 Example File Format
+### 🔄 System Flow:
+1. User selects an option from the menu  
+2. The system performs the selected operation  
+3. Data is stored and updated in vectors  
+4. Menu repeats until the user exits  
+
+---
+
+## 4. 💻 Implementation / Source Code
+The project is implemented in C++ and includes the following features:
+
+- Add Book  
+- View Books  
+- Search Book  
+- Delete Book  
+- Issue Book  
+- Return Book  
+- View Issued Books  
+
+### 🛠 Technologies Used:
+- **C++ Programming Language**  
+- **Standard Template Library (STL - vector)**  
+
+---
+
+## 5. ✅ Conclusion
+This project demonstrates how **Object-Oriented Programming** can be used to build a real-world application.  
+It improves understanding of concepts like **inheritance, polymorphism, and data handling**.
+
+### 🔮 Future Improvements:
+- Add **file handling** for permanent data storage  
+- Create a **graphical user interface (GUI)**  
+- Connect with a **database**  
+
+---
+
+## 👤 Author
+- Roshani  
+- Prachi  
+- Margi  
+
+---
+
+## ▶ How to Run
+1. Compile the program using a **C++ compiler**  
+2. Run the **executable file**  
+3. Follow the **menu instructions**  
+
+---
